@@ -22,7 +22,7 @@
 | **Fedora, openSUSE** | Download the **.rpm** and double-click it, then click **Install**. |
 | **Arch, CachyOS, others** | Download the **file**, right-click it → **Properties → Permissions** → turn on **Allow executing file as program**, then double-click it. |
 
-After that, open **Linux Store** from your apps menu.
+With the .deb or .rpm, **Linux Store** then appears in your apps menu.
 
 > [!TIP]
 > The single-file version updates itself. The .deb and .rpm versions tell you when a new version is out: download it here and open it the same way.
