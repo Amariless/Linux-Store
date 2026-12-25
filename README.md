@@ -11,6 +11,7 @@
 
 <p align="center">
   <a href="https://github.com/Amariless/Linux-Store/releases/latest"><img src="https://img.shields.io/github/v/release/Amariless/Linux-Store?label=version&color=7fbbb3" alt="Latest version"></a>
+  <a href="https://github.com/Amariless/Linux-Store/releases"><img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/Amariless/apps/stats/Linux-Store.json" alt="Installer downloads"></a>
   <img src="https://img.shields.io/badge/license-MIT-3d444d" alt="MIT license">
   <img src="https://img.shields.io/badge/platform-Linux-3d444d" alt="Linux">
 </p>
