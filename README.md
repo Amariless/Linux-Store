@@ -50,7 +50,7 @@ When an app is in more than one place you see a single card, and on its page you
 <td><img src="docs/07-itch-page.png" alt="An itch.io game page with its screenshots, author and a warning that it is not signed"></td>
 </tr>
 <tr>
-<td valign="top"><b>Games from itch.io.</b> Browse games and game-making tools with a Linux version, and filter by platform, price and more than 800 genres. Looking around needs no account; itch.io asks for a free one to install.</td>
+<td valign="top"><b>Games from itch.io.</b> Browse games and game-making tools with a Linux version, and filter by platform, price, rating and more than 800 genres. Looking around needs no account; itch.io asks for a free one to install and to search by name. Games for adults stay blurred until you say otherwise.</td>
 <td valign="top"><b>Install, play, update, remove.</b> Paid games you don't own say Buy and open their page in your browser. Games open in a sandbox that can't see your files. What you installed keeps opening even if itch.io or its installer stop working.</td>
 </tr>
 </table>
@@ -61,7 +61,7 @@ When an app is in more than one place you see a single card, and on its page you
   <img src="docs/08-wishlist.png" alt="The wishlist, with apps and games grouped by store" width="100%">
 </p>
 
-Press the heart on any app or game to keep it for later. The list is grouped by store, works offline and is saved only on your computer.
+Press the heart on any app or game to keep it for later. The list is grouped by store or in folders of your own, works offline and is saved only on your computer.
 
 <details>
 <summary><b>If a store changes or fails</b></summary>
@@ -137,8 +137,19 @@ It has been tested with a simulated server, **not yet with the real CurseForge**
 Median of 10 runs on a Ryzen 7 8700F with 62 GB of RAM and CachyOS. A slower computer will give higher figures. The very first launch, which builds the catalog, took 1.9 s. You can [repeat the test](https://github.com/Amariless/Linux-Store-source#speed) on yours.
 
 <details>
-<summary><b>What's new in 1.5</b></summary>
+<summary><b>What's new in 1.6</b></summary>
 <br>
+
+**1.6.0**
+
+- itch.io: search by name with your account, ratings on every card and a filter by rating.
+- itch.io: games for adults appear blurred, and the app asks before opening one. You choose what to do with them in Settings.
+- Wishlist folders, with things from any store.
+- Click an author's name to see everything else they have in that store.
+- Closing the window during an installation no longer cuts it off: the app asks, and can close by itself when it's done.
+- Sturdier installs: something cut off by a power failure no longer leaves files behind, and replacing an AppImage keeps the old one until the new one is in place.
+- Opens faster, and the GitHub tab no longer freezes the window for a moment.
+- An error log, kept only on your computer, with a button to open it.
 
 **1.5.0**
 
