@@ -46,14 +46,22 @@ When an app is in more than one place you see a single card, and on its page you
 <td valign="top"><b>GitHub, with care.</b> Browse about 2,000 projects that publish something for Linux, or paste any project's address. Almost nothing on GitHub is signed, so you always see a warning and confirm before installing. The community's AppImageHub list is here too.</td>
 </tr>
 <tr>
-<td><img src="docs/06-itch.png" alt="The itch.io tab with games that have a Linux version, filters by genre and price"></td>
+<td><img src="docs/06-itch.png" alt="The itch.io tab with games that have a Linux version and the list of 835 genres open, with its own search box"></td>
 <td><img src="docs/07-itch-page.png" alt="An itch.io game page with its screenshots, author and a warning that it is not signed"></td>
 </tr>
 <tr>
-<td valign="top"><b>Games from itch.io.</b> Browse games and game-making tools with a Linux version, and filter by genre, price, order and tag. Looking around needs no account; itch.io asks for a free one to install.</td>
-<td valign="top"><b>Install, play, update, remove.</b> Games open in a sandbox that can't see your files. What you installed keeps opening even if itch.io or its installer stop working.</td>
+<td valign="top"><b>Games from itch.io.</b> Browse games and game-making tools with a Linux version, and filter by platform, price and more than 800 genres. Looking around needs no account; itch.io asks for a free one to install.</td>
+<td valign="top"><b>Install, play, update, remove.</b> Paid games you don't own say Buy and open their page in your browser. Games open in a sandbox that can't see your files. What you installed keeps opening even if itch.io or its installer stop working.</td>
 </tr>
 </table>
+
+### A wishlist for every store
+
+<p align="center">
+  <img src="docs/08-wishlist.png" alt="The wishlist, with apps and games grouped by store" width="100%">
+</p>
+
+Press the heart on any app or game to keep it for later. The list is grouped by store, works offline and is saved only on your computer.
 
 <details>
 <summary><b>If a store changes or fails</b></summary>
@@ -129,8 +137,19 @@ It has been tested with a simulated server, **not yet with the real CurseForge**
 Median of 10 runs on a Ryzen 7 8700F with 62 GB of RAM and CachyOS. A slower computer will give higher figures. The very first launch, which builds the catalog, took 1.9 s. You can [repeat the test](https://github.com/Amariless/Linux-Store-source#speed) on yours.
 
 <details>
-<summary><b>What's new in 1.4.0</b></summary>
+<summary><b>What's new in 1.5</b></summary>
 <br>
+
+**1.5.0**
+
+- Wishlist for every store.
+- itch.io: Buy button for paid games, installable demos, and your profile with your picture and purchases.
+- itch.io: filters for platform, price with a maximum and more than 800 genres, sorted by use or by name. They are remembered.
+- Enlarge the icon or cover of anything.
+- Windows fit small, scaled and multiple screens.
+- itch.io: searching by name found almost nothing. It now shows the matching genre and your own games, and opens itch.io's own search for the rest.
+
+**1.4.0**
 
 - New itch.io tab, with sandboxed games.
 - New sources: elementary AppCenter, whose apps are signed, and the AppImageHub list inside the GitHub tab.
