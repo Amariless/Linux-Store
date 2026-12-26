@@ -140,6 +140,12 @@ Median of 10 runs on a Ryzen 7 8700F with 62 GB of RAM and CachyOS. A slower com
 <summary><b>What's new in 1.6</b></summary>
 <br>
 
+**1.6.2**
+
+- The window no longer uses the processor while nothing is happening.
+- Long lists of installed packages open and filter at once, scroll smoothly and use less memory.
+- The first start shows apps sooner.
+
 **1.6.1**
 
 - *Update all* turns off once everything is already queued, and removing something from the queue takes effect at once.
