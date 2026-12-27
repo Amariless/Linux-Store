@@ -140,6 +140,12 @@ Median of 10 runs on a Ryzen 7 8700F with 62 GB of RAM and CachyOS. A slower com
 <summary><b>What's new in 1.6</b></summary>
 <br>
 
+**1.6.5**
+
+- Your Steam and Epic Games games have their own section in Installed: open them, open their folder or uninstall them from there.
+- Programs in your home folder can be removed too, not only AppImages, when the app can tell which files are theirs.
+- Apps that Flathub no longer offers show their icon again.
+
 **1.6.4**
 
 - Every installed app has a button that opens its folder, in the Installed list and on its page. Your file manager shows the program already selected when it can.
