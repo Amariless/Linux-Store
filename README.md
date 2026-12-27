@@ -137,6 +137,17 @@ It has been tested with a simulated server, **not yet with the real CurseForge**
 Median of 10 runs on a Ryzen 7 8700F with 62 GB of RAM and CachyOS. A slower computer will give higher figures. The very first launch, which builds the catalog, took 1.9 s. You can [repeat the test](https://github.com/Amariless/Linux-Store-source#speed) on yours.
 
 <details>
+<summary><b>What's new in 1.7</b></summary>
+<br>
+
+- Settings drop down from the title bar in a panel of their own, sorted into tabs.
+- A refresh button in Explore, GitHub, itch.io, CurseForge and Installed. The list stays in place while it works.
+- Optional itch.io checker, off by default. It adds a button to the tab that tells you what works, what fails and what to do, even if the rest of the tab is broken. It doesn't use your account or touch your games.
+- Opening your itch.io profile no longer flickers when your account has no games.
+
+</details>
+
+<details>
 <summary><b>What's new in 1.6</b></summary>
 <br>
 
